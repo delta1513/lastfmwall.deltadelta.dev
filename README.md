@@ -1,12 +1,15 @@
 # Last.fm Animated Track Wall
 
+ℹ️ **NOTICE: Lastfm now requires a paid subscription to access all API endpoints. So this project is dead :(**
+
+
+
+
 An animated, vertically scrolling wall of your top Last.fm album art. Add your username to the URL:
 
 ```
 https://<your-site>/?username=your_username
 ```
-
-⚠️ This app is vibe-coded ⚠️
 
 This is a static Next.js site (`output: "export"`) served by a Cloudflare Worker. It calls the Last.fm [`user.getTopAlbums`](https://www.last.fm/api/show/user.getTopAlbums) API straight from the browser (top 100 albums over the last 12 months).
 
